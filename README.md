@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/dot-orb.gif" width="260" alt="Rotating cyan particle orb" />
+
 
 # ATHARV SHARMA
 ### `SOFTWARE ENGINEERING • CREATIVE TECHNOLOGY • AI`
