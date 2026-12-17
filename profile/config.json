@@ -1,0 +1,79 @@
+{
+  "username": "Athxrv04",
+  "name": "Atharv",
+  "role": "Full stack developer / AI ML engineer",
+  "location": "Indore, India",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "message": "Building AI agent workflows and full-stack web apps",
+      "date": "today"
+    },
+    {
+      "message": "Learning PyTorch, RAG pipelines, and system design",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped GlyphLab and Logica algorithm visualizer",
+      "date": "last month"
+    },
+    {
+      "message": "Started coding and building on the web",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C", "icon": "c" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Blender", "icon": "blender" }
+  ],
+  "projects": [
+    {
+      "name": "logica",
+      "url": "https://github.com/Athxrv04/logica",
+      "description": "Interactive algorithm and data structure visualizer with deterministic step-by-step trace.",
+      "language": "TypeScript",
+      "tags": ["Algorithms", "DSA", "Visualizer"]
+    },
+    {
+      "name": "glyphlab",
+      "url": "https://github.com/Athxrv04/glyphlab",
+      "description": "Browser-based image-to-ASCII studio with live camera input and real-time export.",
+      "language": "TypeScript",
+      "tags": ["ASCII", "Canvas", "Creative"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@Athxrv04",
+      "url": "https://github.com/Athxrv04",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "atharv-sharma-dev",
+      "url": "https://www.linkedin.com/in/atharv-sharma-dev",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "atharvsharma.dev@gmail.com",
+      "url": "mailto:atharvsharma.dev@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}
