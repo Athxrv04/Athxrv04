@@ -358,7 +358,7 @@
   <rect class="sq-pop" style="animation-delay:0.602s" x="681" y="86" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <rect class="sq-pop" style="animation-delay:0.612s" x="681" y="101" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <rect class="sq-pop" style="animation-delay:0.622s" x="681" y="116" width="12" height="12" rx="3" fill="#E1EBF5"/>
-  <rect class="sq-pop" style="animation-delay:0.632s" x="681" y="131" width="12" height="12" rx="3" fill="#E1EBF5"/>
+  <rect class="sq-pop" style="animation-delay:0.632s" x="681" y="131" width="12" height="12" rx="3" fill="#1668E3"/>
   <rect class="sq-pop" style="animation-delay:0.642s" x="681" y="146" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <rect class="sq-pop" style="animation-delay:0.652s" x="681" y="161" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <rect class="sq-pop" style="animation-delay:0.662s" x="681" y="176" width="12" height="12" rx="3" fill="#E1EBF5"/>
@@ -416,10 +416,11 @@
   <rect class="sq-pop" style="animation-delay:0.734s" x="801" y="116" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <rect class="sq-pop" style="animation-delay:0.744s" x="801" y="131" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <rect class="sq-pop" style="animation-delay:0.754s" x="801" y="146" width="12" height="12" rx="3" fill="#B9D6F7"/>
+  <rect class="sq-pop" style="animation-delay:0.764s" x="801" y="161" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <g class="fade-hold" style="animation-delay:0.300s">
     <rect x="850" y="52" width="394" height="58" rx="10" fill="#EAF1F9" stroke="#D3E1F0" stroke-width="1.5"/>
     <text x="866" y="74" font-size="11" font-weight="700" fill="#566B82">TOTAL CONTRIBUTIONS</text>
-    <text x="866" y="96" font-size="16" font-weight="700" fill="#0B1524">41 commits</text>
+    <text x="866" y="96" font-size="16" font-weight="700" fill="#0B1524">44 commits</text>
     <text x="1228" y="95" text-anchor="end" font-size="12" font-weight="400" fill="#566B82">Past 52 weeks</text>
   </g>
   <g class="fade-hold" style="animation-delay:0.460s">
