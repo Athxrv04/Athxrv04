@@ -415,6 +415,7 @@
   <rect class="sq-pop" style="animation-delay:0.724s" x="801" y="101" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <rect class="sq-pop" style="animation-delay:0.734s" x="801" y="116" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <rect class="sq-pop" style="animation-delay:0.744s" x="801" y="131" width="12" height="12" rx="3" fill="#E1EBF5"/>
+  <rect class="sq-pop" style="animation-delay:0.754s" x="801" y="146" width="12" height="12" rx="3" fill="#E1EBF5"/>
   <g class="fade-hold" style="animation-delay:0.300s">
     <rect x="850" y="52" width="394" height="58" rx="10" fill="#EAF1F9" stroke="#D3E1F0" stroke-width="1.5"/>
     <text x="866" y="74" font-size="11" font-weight="700" fill="#566B82">TOTAL CONTRIBUTIONS</text>
